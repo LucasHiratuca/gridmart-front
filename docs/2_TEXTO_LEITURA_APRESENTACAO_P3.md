@@ -1,103 +1,100 @@
-# 🎙️ Roteiro de Fala para Leitura em Vídeo (P3) — GridMart
+# 🎙️ Roteiro de Fala (P3) — GridMart
 
 > **Aluno:** Lucas Tetsuya Hiratuca (`LucasHiratuca`)  
-> **Grupo:** G3 — Projeto GridMart  
-> **Função:** Documentação Técnica, Modelagem de Arquitetura e Front-End  
-> **Tempo estimado de fala:** 5 minutos e 45 segundos a 6 minutos e 20 segundos (margem segura dentro do limite máximo de 7 minutos).  
-> **Dica de gravação:** Deixe os prints do arquivo `1_PRINTS_E_LEGENDAS_P3.md` abertos na ordem (ou compartilhe a janela correspondente) e alterne a imagem na tela sempre que encontrar a indicação **`👉 [MOSTRAR NA TELA: ...]`**.
+> **Grupo:** G3 | **Papel:** Documentação Técnica, Arquitetura e Front-End  
+> **Tempo total de fala:** ~4 a 5 minutos (ritmo natural, direto ao ponto).  
+> **Como usar:** Conforme for falando, troque a tela na indicação **`👉 [MOSTRAR: ...]`**.
 
 ---
 
-### [0:00 - 1:15] Introdução: O Projeto, a Demanda do Agente Externo e Minhas Atividades
+### 1. Introdução: Demanda, Solução e Meu Papel (~1 min)
 
-"Olá, professor! Tudo bem?  
-Meu nome é **Lucas Tetsuya Hiratuca**, sou integrante do grupo G3 no Projeto Integrador e venho apresentar minha avaliação individual da P3 do projeto **GridMart**.
+"Olá, professor! Sou o **Lucas Tetsuya Hiratuca**, do grupo G3, e venho apresentar minha entrega individual da P3 no projeto **GridMart**.
 
-Para contextualizar nossa entrega, começo explicando a demanda trazida pelo nosso **agente externo**, o responsável pelo projeto. A necessidade dele era modernizar uma operação de comércio convencional e transformá-la em uma **loja física 100% autônoma** — no conceito de *micromarket* ou *honest market*. O objetivo principal era viabilizar o funcionamento contínuo, 24 horas por dia, eliminando a dependência de atendentes humanos presenciais, mas mantendo um controle rigoroso de segurança contra acessos indevidos e inadimplência.
+O projeto nasceu de uma dor real do nosso **agente externo** (o responsável pelo projeto): ele queria transformar uma loja convencional em um **mercado 100% autônomo** (estilo *honest market*). A meta era funcionar 24 horas por dia sem atendentes presenciais para cortar custos, mas mantendo a segurança contra furtos e calotes.
 
-Para solucionar essa demanda, o **GridMart** foi desenvolvido para cobrir todo o ciclo da loja autônoma de ponta a ponta:
-1. **Na entrada**, o sistema faz a identificação e triagem do cliente por CPF, liberando a porta física apenas para usuários cadastrados e ativos;
-2. **Dentro da loja**, o cliente utiliza o Totem de autoatendimento para escanear os códigos de barra dos produtos e acompanhar o carrinho em tempo real;
-3. **No pagamento**, a venda é processada instantaneamente com geração de QR Code Pix integrado à API do **Mercado Pago**;
-4. **Na saída**, um token temporizado de segurança de 25 segundos libera a trava física da porta;
-5. E, para a gestão do agente externo, estruturamos um **Painel Administrativo completo**, com cadastro guiado de produtos em 4 etapas, grupos de preço, controle de clientes, histórico de vendas e logs de auditoria da porta.
+Para resolver isso, criamos o **GridMart**, que fecha todo o ciclo de compras:
+1. **Entrada:** o cliente digita o CPF e a porta só destrava se ele estiver liberado no sistema;
+2. **Compra:** no Totem, ele mesmo escaneia os produtos e vê o carrinho em tempo real;
+3. **Pagamento:** gera na hora o QR Code Pix integrado ao Mercado Pago com baixa automática;
+4. **Saída:** recebe um token temporizado de 25 segundos para abrir a porta ao sair;
+5. **Gestão:** um painel completo para o lojista cadastrar produtos, ver vendas e checar acessos.
 
-Dentro desse escopo, as **minhas atividades individuais no projeto** se concentraram em três frentes centrais:
-- Primeiro, na **Documentação Técnica e Modelagem de Arquitetura**, especificando os contratos da nossa API Edge na Cloudflare, a modelagem relacional do banco de dados D1 e as regras de segurança e auditoria;
-- Segundo, no desenvolvimento de **Front-End**, atuando na construção das telas do Portal Inicial, no leitor e validador oficial de CPF do Totem e na interface do Terminal de Acesso à porta;
-- E terceiro, no **alinhamento contínuo com o agente externo**, conduzindo a introdução da nossa reunião de acompanhamento, moderando a pauta e redigindo a ata executiva que formalizou o andamento do projeto e o mapeamento de pendências."
-
----
-
-### [1:15 - 2:05] Comprovação de Autoria e Histórico de Commits no GitHub
-
-"Apresentado o contexto da demanda e o meu papel, passo a comprovar visualmente a autoria e as datas de entrega de cada uma dessas atividades através do histórico oficial de commits no GitHub.
-
-👉 **[MOSTRAR NA TELA: Print 1A — Commits no repositório gridmart-api]**  
-Aqui na tela de commits do backend `gridmart-api`, filtrada pelo meu usuário **LucasHiratuca**, é possível verificar a datação dos meus commits principais nos dias **25 de Setembro** e **18 de Outubro**, com os hashes correspondentes, comprovando a estruturação contínua da documentação da API e modelagem do banco.
-
-👉 **[MOSTRAR NA TELA: Print 1B — Commits no repositório gridmart-front]**  
-Já no repositório do frontend `gridmart-front`, temos os meus commits nos dias **07 de Novembro** e **14 de Novembro**, com o hash `e379cc8`, onde documentei as inovações visuais e administrativas da aplicação, e o commit `cac6a65`, onde consolidei o relatório executivo da reunião de acompanhamento com o responsável pelo projeto."
+Dentro da equipe, minhas **principais atividades** foram:
+- **Documentação e Arquitetura:** estruturei os contratos da nossa API na Cloudflare e modelei o banco de dados;
+- **Front-End:** desenvolvi o Portal Inicial, o validador oficial de CPF do Totem e a tela de Acesso na porta;
+- **Alinhamento com o Agente Externo:** conduzi a apresentação do projeto na nossa reunião de acompanhamento e escrevi a ata oficial."
 
 ---
 
-### [2:05 - 3:25] Evolução Técnica Semanal Documentada
+### 2. Comprovação de Autoria no GitHub (~40 seg)
 
-"Avançando para a comprovação de como essas soluções foram especificadas semana a semana:
+"Para comprovar minhas entregas com datas e autoria, mostro os históricos de commits no GitHub:
 
-👉 **[MOSTRAR NA TELA: Print 2A — Commit acfb983 (18/09/2026)]**  
-No primeiro commit do backend, em setembro, documentei a concepção inicial do GridMart: a arquitetura Edge serverless hospedada na Cloudflare utilizando **Hono**, banco relacional distribuído **Cloudflare D1** com **Drizzle ORM**, e os primeiros contratos de rotas para o módulo de produtos.
+👉 **[MOSTRAR: Print 1A — Commits gridmart-api]**  
+No repositório da API, filtrado pelo meu usuário **LucasHiratuca**, dá para ver minhas entregas principais em **25 de setembro** e **18 de outubro**, documentando toda a base do backend.
 
-👉 **[MOSTRAR NA TELA: Print 2B — Commit 7b5c228 (25/09/2026)]**  
-Na semana seguinte, detalhei a reestruturação da API e a implementação de dois módulos centrais solicitados pelo agente externo: o **Módulo de Acesso**, responsável por validar o CPF, registrar auditoria em banco e gerenciar a fila assíncrona de comandos da porta consumida pelo ESP32 com token de segurança; e o **Módulo de Vendas**, responsável pelo cálculo dos pedidos e geração de Pix. Também registrei a criação do firmware Arduino para o microcontrolador da fechadura.
-
-👉 **[MOSTRAR NA TELA: Print 2C — Commit f9d10c4 (18/10/2026)]**  
-Em outubro, consolidei a arquitetura integrada dos três pilares: Front, API e IoT. Documentei a refatoração do módulo de produtos com a factory genérica `crud.ts`, que reduziu drasticamente o código repetitivo, o vínculo de comprador nas vendas, e estruturei o Diagrama Entidade-Relacionamento do banco de dados.
-
-👉 **[MOSTRAR NA TELA: Print 2D — Commit e379cc8 (07/11/2026)]**  
-Em novembro, no frontend, documentei as funcionalidades de alto impacto entregues: o assistente guiado de cadastro de produtos em 4 etapas com gerador automático de nomes comerciais, os novos módulos administrativos de grupos de preço e categorias, a padronização da identidade visual e a modernização para React 19 com TanStack Query."
+👉 **[MOSTRAR: Print 1B — Commits gridmart-front]**  
+E no repositório do front-end, estão meus commits em **7 de novembro** (documentando as novas telas) e **14 de novembro** (com o relatório executivo da reunião)."
 
 ---
 
-### [3:25 - 4:25] Relatório Executivo da Reunião e Alinhamento com o Agente Externo
+### 3. Evolução Semanal Documentada (~1 min 15 seg)
 
-"Seguindo a orientação da P3 para projetos com etapas em andamento, apresento agora a comprovação do alinhamento formal realizado com o nosso agente externo:
+"Aqui mostro a evolução do projeto semana a semana:
 
-👉 **[MOSTRAR NA TELA: Print 2E — Commit cac6a65 (14/11/2026 - IMPLEMENTACOES-RECENTES.md)]**  
-Este commit registra a ata oficial da reunião de acompanhamento que apresentei ao responsável pelo projeto.  
-Nela, deixamos formalmente registrado que **toda a estrutura de software já está 100% desenvolvida, funcional e hospedada em produção na Cloudflare**, com a API gerenciando clientes, visitas, produtos, vendas e o Pix integrado ao **Mercado Pago**.
+👉 **[MOSTRAR: Print 2A — Commit acfb983]**  
+Em setembro, estruturei a primeira versão da API na Cloudflare usando Hono e banco D1 com Drizzle ORM.
 
-Ao mesmo tempo, mantivemos total transparência ao diagnosticar o ponto que ainda precisa ser integrado para o ciclo físico completo: a comunicação com o microcontrolador ESP32 para abertura automática da porta física. Esse alinhamento de escopo, com as 5 próximas etapas definidas, garantiu que o agente externo acompanhasse com clareza a evolução do projeto."
+👉 **[MOSTRAR: Print 2B — Commit 7b5c228]**  
+Na semana seguinte, detalhei os módulos essenciais: o de Acesso (com validação de CPF e fila de comandos da porta) e o de Vendas com Pix, além do código do ESP32 para a fechadura.
 
----
+👉 **[MOSTRAR: Print 2C — Commit f9d10c4]**  
+Em outubro, integrei Front, API e IoT. Refatorei o módulo de produtos eliminando código duplicado e desenhei o Diagrama do banco de dados.
 
-### [4:25 - 5:45] Comprovação do Sistema em Funcionamento e Código-Fonte
-
-"Para comprovar que o sistema que documentei e ajudei a construir realmente existe, funciona e possui código de qualidade, trago as telas reais da aplicação integrada com os blocos de código correspondentes:
-
-👉 **[MOSTRAR NA TELA: Print 3A — Portal Inicial (/)]**  
-Esta é a tela inicial do GridMart rodando no navegador e consumindo nossa API em produção na Cloudflare Workers. Ela oferece acesso rápido aos três módulos solicitados pelo agente externo: Totem, Controle de Acesso e Painel Administrativo.
-
-👉 **[MOSTRAR NA TELA: Print 3A (Código) — HomePage.tsx]**  
-E aqui vemos o código-fonte que executa essa tela em `HomePage.tsx`. Destaque para a aplicação do nosso componente oficial `BrandLogo` e a renderização dinâmica dos cartões com Tailwind CSS.
-
-👉 **[MOSTRAR NA TELA: Print 3B — Totem de Autoatendimento (/totem)]**  
-Aqui está o Totem de compras em escala Kiosk de autoatendimento, exibindo as quatro etapas do fluxo: Entrada, Compra, Pagamento e Saída, começando pela identificação do cliente.
-
-👉 **[MOSTRAR NA TELA: Print 3B (Código) — steps.tsx (IdentifyStep)]**  
-No código de `steps.tsx`, vemos a função `submit()` executando a validação matemática de CPF pelo algoritmo oficial da Receita Federal antes de enviar para a API, além da interface do leitor de autoatendimento.
-
-👉 **[MOSTRAR NA TELA: Print 3C — Terminal de Acesso (/acesso)]**  
-Aqui temos o terminal de acesso da porta, onde o cliente digita o CPF na entrada para acionar a liberação física da fechadura.
-
-👉 **[MOSTRAR NA TELA: Print 3C (Código) — AccessPage.tsx]**  
-E no código de `AccessPage.tsx`, vemos o tratamento do formulário, as mensagens de validação e o acionamento assíncrono dos métodos `checkAccess` e `enterStore`, que destravam a porta e abrem a visita do cliente no banco de dados."
+👉 **[MOSTRAR: Print 2D — Commit e379cc8]**  
+Em novembro, registrei as melhorias do front-end: cadastro de produtos em 4 etapas com gerador automático de nomes, grupos de preço e a nova identidade visual."
 
 ---
 
-### [5:45 - 6:15] Conclusão
+### 4. Reunião e Status Atual do Projeto (~50 seg)
 
-"Com isso, concluo minha apresentação da P3.  
-Pude demonstrar com clareza a demanda do agente externo, como o GridMart soluciona a operação de um micromercado autônomo e todas as minhas atividades individuais em documentação técnica, modelagem de arquitetura e desenvolvimento front-end, comprovadas pelo GitHub e pelo sistema em funcionamento.
+"Seguindo a orientação da P3 sobre o andamento real do projeto:
 
-Muito obrigado pela atenção, professor, e fico à disposição para qualquer dúvida!"
+👉 **[MOSTRAR: Print 2E — Commit cac6a65 (Relatório da Reunião)]**  
+Neste commit registrei a ata da reunião com o agente externo.  
+Deixamos claro que **todo o software já está 100% pronto e rodando na nuvem da Cloudflare**, com Pix no Mercado Pago e controle de estoque e visitas funcionando.
+
+E, com total transparência, apontamos a única pendência para o ciclo físico completo: ligar o microcontrolador ESP32 na fechadura real da porta. O agente externo acompanhou tudo e aprovou as próximas etapas."
+
+---
+
+### 5. Sistema em Execução e Código-Fonte (~1 min)
+
+"Para comprovar o funcionamento prático, mostro as telas que implementei junto com o código:
+
+👉 **[MOSTRAR: Print 3A — Portal Inicial]**  
+O portal do GridMart rodando no navegador, dando acesso ao Totem, à Porta e ao Admin.
+
+👉 **[MOSTRAR: Print 3A (Código) — HomePage.tsx]**  
+O código correspondente em React com Tailwind CSS e a logo oficial da loja.
+
+👉 **[MOSTRAR: Print 3B — Totem Kiosk]**  
+A tela do Totem no caixa, guiando o cliente desde o CPF até a saída.
+
+👉 **[MOSTRAR: Print 3B (Código) — steps.tsx]**  
+O código onde implementei a validação matemática oficial do CPF antes de liberar a compra.
+
+👉 **[MOSTRAR: Print 3C — Terminal da Porta]**  
+A tela que fica na entrada da loja física para o cliente se identificar.
+
+👉 **[MOSTRAR: Print 3C (Código) — AccessPage.tsx]**  
+E a chamada assíncrona que envia o CPF para a API destravar a porta e abrir a visita."
+
+---
+
+### 6. Conclusão (~20 seg)
+
+"Assim, comprovei a demanda do agente externo, como o GridMart atende o comércio autônomo e todas as minhas atividades de documentação, arquitetura e front-end com histórico no GitHub e telas reais.
+
+Muito obrigado, professor!"
