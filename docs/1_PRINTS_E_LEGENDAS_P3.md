@@ -85,7 +85,7 @@ Este documento reúne todas as 10 capturas de tela oficiais que comprovam formal
 ### Print 3A — Arquitetura de Roteamento SPA e Rotas Protegidas (`src/App.tsx`)
 ![Roteamento SPA App.tsx](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_code_app.png)
 
-* **Legenda / O que é:** Visualização no GitHub do arquivo `src/App.tsx` (`#L1–L52`).
+* **Legenda / O que é:** Card de código de `front/src/App.tsx` (`linhas 26 a 52`).
 * **Atividade desenvolvida por Lucas:** Estruturação da arquitetura de roteamento SPA utilizando `React Router v8`. Configuração do provedor TanStack Query v5, mapeamento das rotas públicas (`/`, `/totem`, `/acesso`) e estrutura de rotas aninhadas sob o layout administrativo (`/admin/produtos`, `/admin/categorias`, `/admin/precos`, `/admin/vendas`, `/admin/visitas`), além de rotas de redirecionamento global.
 * **Finalidade:** Sustentação e navegação unificada de toda a aplicação web do GridMart.
 
@@ -94,8 +94,8 @@ Este documento reúne todas as 10 capturas de tela oficiais que comprovam formal
 ### Print 3B — Camada Central de Comunicação HTTP e Sessão (`src/lib/api.ts`)
 ![Cliente HTTP api.ts](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_code_api.png)
 
-* **Legenda / O que é:** Visualização no GitHub do arquivo `src/lib/api.ts` (`#L27–L85`).
-* **Atividade desenvolvida por Lucas:** Implementação da camada central de comunicação com o backend na Cloudflare Workers (`API_BASE_URL`), tipagem estrita de requisições e respostas, gerenciamento e persistência de sessão de administração (`x-admin-token`) via `localStorage`, e classe padronizada `ApiError` para tratamento de erros.
+* **Legenda / O que é:** Card de código de `front/src/lib/api.ts` (`linhas 67 a 92`).
+* **Atividade desenvolvida por Lucas:** Implementação da função genérica de requisição HTTP `request<T>`, tipagem completa de parâmetros (`RequestOptions`), injeção automática do cabeçalho de autenticação `x-admin-token` recuperado do `localStorage` e integração segura com a `API_BASE_URL`.
 * **Finalidade:** Comunicação desacoplada, segura e padronizada entre a interface SPA e as Cloudflare Workers.
 
 ---
@@ -103,6 +103,6 @@ Este documento reúne todas as 10 capturas de tela oficiais que comprovam formal
 ### Print 3C — Infraestrutura de Build, Tooling e Deploy Serverless (`package.json`)
 ![Infraestrutura package.json](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_code_infra.png)
 
-* **Legenda / O que é:** Visualização no GitHub do arquivo `package.json` e configuração de deploy (`public/_redirects`).
+* **Legenda / O que é:** Card de código de `front/package.json` (`linhas 6 a 27`).
 * **Atividade desenvolvida por Lucas:** Configuração e padronização dos scripts de build em Vite + React 19, checagem estática de qualidade com Oxlint, estruturação de dependências modernas (Tailwind CSS v4, Lucide, Radix UI) e arquivo `_redirects` para deploy no Cloudflare Pages com suporte a rotas SPA.
 * **Finalidade:** Garantir pipeline de compilação rápida, controle de qualidade de código e deploy sem interrupções.

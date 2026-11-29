@@ -65,18 +65,18 @@
 ### 3A. Arquitetura de Roteamento SPA e Rotas Protegidas (`src/App.tsx`)
 ![Roteamento SPA App.tsx](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_code_app.png)
 
-**Descrição breve:** Configuração do roteador aninhado com React Router v8 em `src/App.tsx`, registrando sob autenticação as páginas públicas (`/`, `/totem`, `/acesso`) e o painel administrativo (`/admin/produtos`, `/admin/categorias`, `/admin/precos`, `/admin/vendas`, etc.), integrando o `QueryClientProvider` e container de notificações Sonner.
+**Descrição breve:** Card de código de `front/src/App.tsx` (`linhas 26 a 52`): Configuração do roteador aninhado com React Router v8, registrando sob autenticação as páginas públicas (`/`, `/totem`, `/acesso`) e o painel administrativo (`/admin/produtos`, `/admin/categorias`, `/admin/precos`, `/admin/vendas`, etc.), integrando o `QueryClientProvider` e container de notificações Sonner.
 
 ---
 
 ### 3B. Camada Central de Comunicação HTTP e Sessão (`src/lib/api.ts`)
 ![Cliente HTTP api.ts](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_code_api.png)
 
-**Descrição breve:** Implementação do cliente HTTP centralizado em `src/lib/api.ts`: tipagem das chamadas à API Cloudflare Workers, injeção automática do cabeçalho `x-admin-token` com persistência de sessão no `localStorage` e tratamento global de erros com a classe `ApiError`.
+**Descrição breve:** Card de código de `front/src/lib/api.ts` (`linhas 67 a 92`): Função genérica `request<T>`, tipagem com `RequestOptions`, injeção automática do cabeçalho `x-admin-token` com sessão salva no `localStorage` e integração segura com a `API_BASE_URL`.
 
 ---
 
 ### 3C. Infraestrutura de Build, Tooling e Deploy Serverless (`package.json`)
 ![Infraestrutura package.json](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_code_infra.png)
 
-**Descrição breve:** Estruturação da esteira de compilação em `package.json` e `public/_redirects`: scripts de build otimizados com Vite + React 19, checagem rápida com Oxlint e regras de rewrite SPA para deploy contínuo no Cloudflare Pages.
+**Descrição breve:** Card de código de `front/package.json` (`linhas 6 a 27`): Estruturação da esteira de compilação em `package.json` e `public/_redirects`: scripts de build otimizados com Vite + React 19, checagem rápida com Oxlint e regras de rewrite SPA para deploy contínuo no Cloudflare Pages.
