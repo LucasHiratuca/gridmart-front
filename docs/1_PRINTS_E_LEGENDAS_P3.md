@@ -71,7 +71,7 @@ Este documento reúne todas as 10 capturas de tela oficiais que comprovam formal
 
 ---
 
-### Print 2E — Relatório e Ata da Reunião de Acompanhamento
+### Print 2E — Relatório da Reunião de Acompanhamento
 ![gridmart-front commit cac6a65](https://raw.githubusercontent.com/LucasHiratuca/gridmart-front/master/docs/images/p3_5_front_cac6a65.png)
 
 * **Legenda / O que é:** Relatório Executivo de Reunião no commit `cac6a65` (`14/11/2026`).
